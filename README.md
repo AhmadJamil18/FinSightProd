@@ -2,25 +2,6 @@
 
 A comprehensive fraud detection and analytics platform for financial institutions, payment processors, and fintech companies.
 
-## Quick Start
-
-```bash
-# Install dependencies
-npm install
-
-# Set up environment variables
-# Create .env file with DATABASE_URL, GOOGLE_GENAI_API_KEY, JWT_SECRET
-
-# Set up database
-npm run db:generate
-npm run db:push
-npm run db:seed
-
-# Start development server
-npm run dev
-```
-
-The application will be available at `http://localhost:9002`
 
 ## Features
 
@@ -60,4 +41,5 @@ The documentation includes:
 ## License
 
 Private project. All rights reserved.
+
 
